@@ -4,29 +4,44 @@
       <stop offset="0" stop-color="#2B4A8C"/>
       <stop offset="1" stop-color="#0F1D45"/>
     </linearGradient>
-    <radialGradient id="glow" cx="50%" cy="50%" r="65%">
-      <stop offset="0" stop-color="#FFFBE6"/>
-      <stop offset=".6" stop-color="#FFE9A8"/>
-      <stop offset="1" stop-color="#F4C95D"/>
+    <radialGradient id="glow" cx="62%" cy="50%" r="70%">
+      <stop offset="0" stop-color="#FFFDF0"/>
+      <stop offset=".55" stop-color="#FFE9A0"/>
+      <stop offset="1" stop-color="#F2B93B"/>
     </radialGradient>
-    <linearGradient id="door" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#E9DEC6"/>
-      <stop offset="1" stop-color="#FBF5E6"/>
+    <linearGradient id="wood" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#6B3A1A"/>
+      <stop offset=".5" stop-color="#9A5B2B"/>
+      <stop offset="1" stop-color="#7A4421"/>
+    </linearGradient>
+    <linearGradient id="star" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFD84D"/>
+      <stop offset="1" stop-color="#E7A010"/>
     </linearGradient>
   </defs>
   <rect x="4" y="4" width="120" height="120" rx="28" fill="url(#bg)"/>
   <rect x="11" y="11" width="106" height="106" rx="22" fill="none" stroke="#E8C468" stroke-width="3" opacity=".9"/>
-  <!-- snow / stars -->
-  <g fill="#FFFFFF" opacity=".85">
-    <circle cx="26" cy="30" r="1.6"/><circle cx="104" cy="26" r="1.4"/><circle cx="22" cy="96" r="1.3"/>
-    <circle cx="108" cy="92" r="1.7"/><circle cx="36" cy="18" r="1"/><circle cx="96" cy="108" r="1"/>
+  <!-- door frame -->
+  <rect x="38" y="16" width="70" height="96" rx="7" fill="#4A2810" stroke="#2E1808" stroke-width="2"/>
+  <!-- light behind the door -->
+  <rect x="43" y="21" width="60" height="86" rx="4" fill="url(#glow)"/>
+  <!-- glow rays -->
+  <g stroke="#FFFFFF" stroke-width="1.6" stroke-linecap="round" opacity=".7">
+    <path d="M73 64 L100 38 M73 64 L103 64 M73 64 L100 90"/>
   </g>
-  <!-- opening with light -->
-  <rect x="50" y="28" width="46" height="72" rx="6" fill="url(#glow)" stroke="#E8C468" stroke-width="4"/>
-  <!-- star inside (gold on light → use navy for contrast) -->
-  <path d="M73 44 L77.6 55.4 L89.8 56.2 L80.4 64 L83.4 75.9 L73 69.4 L62.6 75.9 L65.6 64 L56.2 56.2 L68.4 55.4 Z" fill="#E0A82E" stroke="#C48A12" stroke-width="1.2" stroke-linejoin="round"/>
-  <!-- swung-open door panel -->
-  <path d="M50 28 L28 36 L28 96 L50 100 Z" fill="url(#door)" stroke="#E8C468" stroke-width="4" stroke-linejoin="round"/>
-  <path d="M33 45 L45 41 L45 56 L33 58 Z M33 66 L45 68 L45 90 L33 87 Z" fill="none" stroke="#C9B98F" stroke-width="1.6" stroke-linejoin="round"/>
-  <circle cx="44" cy="66" r="3" fill="#E8C468"/>
+  <!-- star behind the door -->
+  <path d="M75 40 L80.9 55.6 L97.5 56.4 L84.6 66.9 L89 83 L75 73.8 L61 83 L65.4 66.9 L52.5 56.4 L69.1 55.6 Z" fill="url(#star)" stroke="#C07A08" stroke-width="1.6" stroke-linejoin="round"/>
+  <!-- wooden door, swung open towards the viewer -->
+  <path d="M43 21 L13 33 L13 105 L43 107 Z" fill="url(#wood)" stroke="#2E1808" stroke-width="2.4" stroke-linejoin="round"/>
+  <!-- planks -->
+  <g stroke="#3F2010" stroke-width="1.6" opacity=".85" stroke-linecap="round">
+    <path d="M23 29 L23 103"/><path d="M33 25 L33 105"/>
+  </g>
+  <!-- wood grain highlights -->
+  <g stroke="#C98B52" stroke-width="1" opacity=".6" stroke-linecap="round">
+    <path d="M17 44 L17 62"/><path d="M28 40 L28 56"/><path d="M38 52 L38 70"/><path d="M19 76 L19 92"/><path d="M29 82 L29 96"/>
+  </g>
+  <!-- iron hinges + handle -->
+  <path d="M43 36 L24 43 L24 49 L43 44 Z M43 84 L24 88 L24 94 L43 92 Z" fill="#2B2B33" opacity=".92"/>
+  <circle cx="19" cy="68" r="3.6" fill="#E8C468" stroke="#8A6414" stroke-width="1.2"/>
 </svg>
