@@ -1,0 +1,200 @@
+{
+ "meta": {
+  "mode": "christmas",
+  "lang": "pl"
+ },
+ "days": [
+  {
+   "day": 1,
+   "icon": "📆",
+   "tone": "motivating",
+   "title": "Start!",
+   "text": "Pierwsze drukowane kalendarze adwentowe powstały w Niemczech na początku XX wieku. Ten jest cyfrowy, ale niespodzianki ma równie dobre. 😉",
+   "challenge": "Ustaw tapetę telefonu na coś świątecznego."
+  },
+  {
+   "day": 2,
+   "icon": "☃️",
+   "tone": "motivating",
+   "title": "Mała zmiana, wielki efekt",
+   "text": "Nawyki rosną jak bałwan: zaczynasz od małej śnieżki, a potem toczy się sama. Najtrudniejsze są pierwsze dni. Właśnie przez nie przechodzisz.",
+   "challenge": "Wypij szklankę wody zaraz po przebudzeniu."
+  },
+  {
+   "day": 3,
+   "icon": "🚀",
+   "tone": "funny",
+   "title": "Kosmiczne dzwonki",
+   "text": "W 1965 r. astronauci Gemini 6 zagrali w kosmosie „Jingle Bells” na harmonijce i dzwoneczkach. To pierwsza piosenka wykonana w kosmosie.",
+   "challenge": "Zrób dziś playlistę świąteczną albo dodaj do niej 3 utwory."
+  },
+  {
+   "day": 4,
+   "icon": "🎄",
+   "tone": "reflective",
+   "title": "Nie musisz być idealny",
+   "text": "Choinka też nie jest symetryczna, a i tak wszyscy ją kochają. Zły dzień to nie zły grudzień.",
+   "challenge": "Wybacz sobie jedno potknięcie z tego tygodnia."
+  },
+  {
+   "day": 5,
+   "icon": "✉️",
+   "tone": "funny",
+   "title": "Mikołaj przed colą",
+   "text": "Czerwony strój Mikołaja pojawiał się na ilustracjach już w XIX wieku, dużo wcześniej niż słynne reklamy coli z lat 30.",
+   "challenge": "Napisz list do Mikołaja. Serio, poprawia humor."
+  },
+  {
+   "day": 6,
+   "icon": "🎅",
+   "tone": "motivating",
+   "title": "Mikołajki",
+   "text": "Prawdziwy św. Mikołaj był biskupem Miry w IV wieku i podobno po kryjomu podrzucał pieniądze potrzebującym. Pierwszy influencer, który nie chciał zasięgów.",
+   "challenge": "Zrób komuś drobną niespodziankę."
+  },
+  {
+   "day": 7,
+   "icon": "🦌",
+   "tone": "funny",
+   "title": "Renifery mają tajemnicę",
+   "text": "Samce reniferów zrzucają poroże jesienią, a samice noszą je przez zimę. Więc zaprzęg Mikołaja to najpewniej… same dziewczyny. 💪",
+   "challenge": "Zrób dziś 20 przysiadów. Renifery też trenują."
+  },
+  {
+   "day": 8,
+   "icon": "❄️",
+   "tone": "reflective",
+   "title": "Sześć ramion",
+   "text": "Każdy płatek śniegu ma sześciokątną symetrię, a jednak dwa identyczne praktycznie się nie zdarzają. Twoja droga też nie musi wyglądać jak cudza.",
+   "challenge": "Wyjdź na 15-minutowy spacer bez słuchawek."
+  },
+  {
+   "day": 9,
+   "icon": "🍪",
+   "tone": "motivating",
+   "title": "Toruńska tradycja",
+   "text": "Pierniki w Toruniu wypieka się od średniowiecza. To jeden z najsłynniejszych polskich smaków na świecie.",
+   "challenge": "Upiecz coś albo kup piernik i podziel się nim."
+  },
+  {
+   "day": 10,
+   "icon": "⏸️",
+   "tone": "reflective",
+   "title": "Pauza",
+   "text": "Grudzień to wyścig: prezenty, wigilie, deadline’y. A gdyby tak dziś niczego nie przyspieszać?",
+   "challenge": "5 minut w ciszy: bez ekranu i bez muzyki."
+  },
+  {
+   "day": 11,
+   "icon": "🍗",
+   "tone": "funny",
+   "title": "Kubełek zamiast karpia",
+   "text": "W Japonii popularną świąteczną tradycją jest… kubełek z KFC. Zamawia się go z wyprzedzeniem! Każda tradycja kiedyś była nowa.",
+   "challenge": "Wymyśl swoją własną, małą świąteczną tradycję."
+  },
+  {
+   "day": 12,
+   "icon": "🇳🇴",
+   "tone": "reflective",
+   "title": "Choinka z Norwegii",
+   "text": "Od 1947 r. Norwegia co roku wysyła Londynowi choinkę na Trafalgar Square w podziękowaniu za pomoc w czasie wojny. Wdzięczność może trwać dekady.",
+   "challenge": "Wyślij komuś wiadomość z podziękowaniem za coś sprzed lat."
+  },
+  {
+   "day": 13,
+   "icon": "🎉",
+   "tone": "motivating",
+   "title": "Łucja dnia przyrzuca",
+   "text": "Polskie przysłowie mówi, że od św. Łucji przybywa dnia. Astronomicznie trochę się spóźnia, ale nastrój się zgadza. Połowa za Tobą!",
+   "challenge": "Nagrodź się za pół drogi czymś małym."
+  },
+  {
+   "day": 14,
+   "icon": "🏠",
+   "tone": "funny",
+   "title": "Sam w domu",
+   "text": "Chyba żaden film nie jest tak związany z polskimi świętami jak „Kevin”. Ciekawe, czy Kevin miałby lepsze postanowienia niż Ty? 😄",
+   "challenge": "Obejrzyj dziś coś świątecznego bez scrollowania telefonu."
+  },
+  {
+   "day": 15,
+   "icon": "💃",
+   "tone": "motivating",
+   "title": "Ruch to prezent",
+   "text": "Każdy spacer to prezent, który dajesz sobie z przyszłości. Przyszły Ty już mówi „dzięki”.",
+   "challenge": "10 minut ruchu: taniec w kuchni też się liczy."
+  },
+  {
+   "day": 16,
+   "icon": "🌲",
+   "tone": "funny",
+   "title": "Choinka w Polsce",
+   "text": "Zwyczaj ubierania choinki przyszedł do Polski z Niemiec dopiero w XIX wieku. Wcześniej wieszano pod sufitem podłaźniczkę, czyli czubek jodły lub świerka.",
+   "challenge": "Powieś coś świątecznego, choćby jedną bombkę."
+  },
+  {
+   "day": 17,
+   "icon": "💭",
+   "tone": "reflective",
+   "title": "Czego naprawdę chcę?",
+   "text": "Za tydzień Wigilia. Gdyby zamiast prezentu dało się dostać jedną rzecz niematerialną, co by to było?",
+   "challenge": "Zapisz odpowiedź i powiedz ją komuś bliskiemu."
+  },
+  {
+   "day": 18,
+   "icon": "🔴",
+   "tone": "motivating",
+   "title": "Rudolf debiutant",
+   "text": "Rudolf z czerwonym nosem powstał w 1939 r. w broszurze reklamowej amerykańskiego domu towarowego. Odmieniec, który ostatecznie prowadzi zaprzęg.",
+   "challenge": "Pochwal kogoś za to, co go wyróżnia."
+  },
+  {
+   "day": 19,
+   "icon": "🎸",
+   "tone": "reflective",
+   "title": "Cicha noc",
+   "text": "„Cicha noc” po raz pierwszy zabrzmiała w 1818 r. w austriackim Oberndorfie, przy akompaniamencie gitary. Podobno organy były zepsute. Dobre rzeczy rodzą się z awarii.",
+   "challenge": "Zrób coś „na szybko” zamiast idealnie, byle zrobić."
+  },
+  {
+   "day": 20,
+   "icon": "⚽",
+   "tone": "reflective",
+   "title": "Rozejm 1914",
+   "text": "W Boże Narodzenie 1914 r. żołnierze na froncie zachodnim spontanicznie przerwali walki, śpiewali kolędy i wymieniali się drobiazgami. Pokój zaczyna się od jednej osoby.",
+   "challenge": "Zakończ jeden mały konflikt, choćby o pilota do TV."
+  },
+  {
+   "day": 21,
+   "icon": "☀️",
+   "tone": "motivating",
+   "title": "Przesilenie",
+   "text": "Około 21 grudnia jest najkrótszy dzień w roku. Od teraz będzie już tylko jaśniej. Dosłownie!",
+   "challenge": "Złap dziś trochę dziennego światła, choćby 10 minut."
+  },
+  {
+   "day": 22,
+   "icon": "🥟",
+   "tone": "funny",
+   "title": "Dwanaście potraw",
+   "text": "Tradycyjnie na wigilijnym stole ma być 12 potraw, a pod obrusem sianko. Nikt nie mówi, że trzeba spróbować wszystkich… ale warto. 😄",
+   "challenge": "Pomóż komuś w przygotowaniach do świąt."
+  },
+  {
+   "day": 23,
+   "icon": "🍽️",
+   "tone": "reflective",
+   "title": "Puste nakrycie",
+   "text": "Polska tradycja zostawiania nakrycia dla niespodziewanego gościa to piękna myśl: w moim domu jest jeszcze miejsce.",
+   "challenge": "Pomyśl, komu możesz jutro złożyć życzenia, choć zwykle tego nie robisz."
+  },
+  {
+   "day": 24,
+   "icon": "⭐",
+   "tone": "motivating",
+   "title": "Wigilia",
+   "text": "Meta! To ostatnie okienko. Opłatek to polska tradycja, której ze świecą szukać na świecie. Łamiąc się nim, mówisz: „Chcę dla Ciebie dobrze”. Wesołych Świąt!",
+   "challenge": "Pochwal się wynikiem: pobierz swoją kartę z podsumowaniem."
+  }
+ ]
+}

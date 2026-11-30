@@ -1,0 +1,249 @@
+{
+ "meta": {
+  "mode": "advent",
+  "lang": "en",
+  "bible": "Douay-Rheims Bible (Challoner revision), public domain"
+ },
+ "days": [
+  {
+   "day": 1,
+   "icon": "🛤️",
+   "tone": "motivating",
+   "title": "Let’s go!",
+   "ref": "Isaiah 40:3",
+   "verse": "The voice of one crying in the desert: Prepare ye the way of the Lord, make straight in the wilderness the paths of our God.",
+   "thought": "Preparing the way starts with a single step. Yours just began. You don’t have to be ready — you just have to be on the road.",
+   "deed": "Write down on a piece of paper why you’re doing this Advent. Hide it until December 24."
+  },
+  {
+   "day": 2,
+   "icon": "⏰",
+   "tone": "reflective",
+   "title": "Don’t doze off",
+   "ref": "Matthew 24:42",
+   "verse": "Watch ye therefore, because ye know not what hour your Lord will come.",
+   "thought": "Keeping watch isn’t nervously checking the clock. It’s paying attention to what matters before it becomes urgent.",
+   "deed": "Keep your phone away for the first 15 minutes after you wake up today."
+  },
+  {
+   "day": 3,
+   "icon": "🌅",
+   "tone": "reflective",
+   "title": "Dawn is closer",
+   "ref": "Romans 13:12",
+   "verse": "The night is passed, and the day is at hand. Let us therefore cast off the works of darkness, and put on the armour of light.",
+   "thought": "December has the longest nights of the year, and yet every day brings us closer to the light. Resolutions work the same way.",
+   "deed": "Light a candle at dinner tonight, just because."
+  },
+  {
+   "day": 4,
+   "icon": "🚗",
+   "tone": "funny",
+   "title": "Patience level: traffic jam",
+   "ref": "1 Corinthians 13:4",
+   "verse": "Charity is patient, is kind: charity envieth not, dealeth not perversely; is not puffed up…",
+   "thought": "Love is patient. Even when the person ahead of you at the checkout pays in pennies, one at a time. 😄",
+   "deed": "Let someone go ahead of you today, in a queue or on the road."
+  },
+  {
+   "day": 5,
+   "icon": "🛋️",
+   "tone": "reflective",
+   "title": "It’s OK to be tired",
+   "ref": "Matthew 11:28",
+   "verse": "Come to me, all you that labour, and are burdened, and I will refresh you.",
+   "thought": "You don’t have to carry everything on your own. Rest isn’t failure — it’s part of the journey.",
+   "deed": "Do something nice for yourself today, guilt-free."
+  },
+  {
+   "day": 6,
+   "icon": "🎅",
+   "tone": "motivating",
+   "title": "St. Nicholas Day",
+   "ref": "Acts 20:35",
+   "verse": "I have shewed you all things, how that so labouring you ought to support the weak, and to remember the word of the Lord Jesus, how he said: It is a more blessed thing to give, rather than to receive.",
+   "thought": "St. Nicholas of Myra gave in secret and never waited for likes. That’s why we’ve remembered him for 1,700 years.",
+   "deed": "Leave someone an anonymous little gift or a kind note."
+  },
+  {
+   "day": 7,
+   "icon": "🕊️",
+   "tone": "funny",
+   "title": "Ambassador of peace",
+   "ref": "Matthew 5:9",
+   "verse": "Blessed are the peacemakers: for they shall be called children of God.",
+   "thought": "Sometimes the greatest act of peace is not posting that last comment in an online argument.",
+   "deed": "Message someone you’ve drifted into a “quiet distance” with, even just “Hey, how are you?”"
+  },
+  {
+   "day": 8,
+   "icon": "💙",
+   "tone": "reflective",
+   "title": "Full of grace",
+   "ref": "Luke 1:28",
+   "verse": "And the angel being come in, said unto her: Hail, full of grace, the Lord is with thee: blessed art thou among women.",
+   "thought": "Mary heard “Hail” on an ordinary day, in the middle of ordinary chores. Great things rarely arrive with fanfare.",
+   "deed": "Notice something good in someone today and tell them."
+  },
+  {
+   "day": 9,
+   "icon": "🐺",
+   "tone": "funny",
+   "title": "The wolf and the lamb",
+   "ref": "Isaiah 11:6",
+   "verse": "The wolf shall dwell with the lamb: and the leopard shall lie down with the kid: the calf and the lion, and the sheep shall abide together, and a little child shall lead them.",
+   "thought": "If the wolf is going to live with the lamb, you can surely manage the neighbour who drills on Sundays. 😉",
+   "deed": "Smile at a neighbour or strike up a chat in the hallway."
+  },
+  {
+   "day": 10,
+   "icon": "📅",
+   "tone": "motivating",
+   "title": "Just today",
+   "ref": "Matthew 6:34",
+   "verse": "Be not therefore solicitous for tomorrow; for the morrow will be solicitous for itself. Sufficient for the day is the evil thereof.",
+   "thought": "You don’t have to win the whole of Advent today. Winning today is enough.",
+   "deed": "Do one thing you’ve been putting off for a week, even a small one."
+  },
+  {
+   "day": 11,
+   "icon": "✨",
+   "tone": "motivating",
+   "title": "The Golden Rule",
+   "ref": "Luke 6:31",
+   "verse": "And as you would that men should do to you, do you also to them in like manner.",
+   "thought": "The simplest user manual for people ever written. Still working without updates for 2,000 years.",
+   "deed": "Thank someone you don’t usually thank: the courier, the cashier, the bus driver."
+  },
+  {
+   "day": 12,
+   "icon": "🕯️",
+   "tone": "reflective",
+   "title": "Light in the darkness",
+   "ref": "John 1:5",
+   "verse": "And the light shineth in darkness, and the darkness did not comprehend it.",
+   "thought": "One candle won’t light up a whole room, but it’s enough to keep anyone from tripping. Be that candle.",
+   "deed": "Visit or call someone who is lonely."
+  },
+  {
+   "day": 13,
+   "icon": "🌹",
+   "tone": "motivating",
+   "title": "Rejoice!",
+   "ref": "Philippians 4:4",
+   "verse": "Rejoice in the Lord always; again, I say, rejoice.",
+   "thought": "You’re halfway there! Joy isn’t the absence of problems — it’s knowing you don’t face them alone.",
+   "deed": "Write down 3 things from this week you’re grateful for."
+  },
+  {
+   "day": 14,
+   "icon": "👂",
+   "tone": "funny",
+   "title": "Two ears, one mouth",
+   "ref": "James 1:19",
+   "verse": "You know, my dearest brethren. And let every man be swift to hear, but slow to speak, and slow to anger.",
+   "thought": "That ratio is no accident. 😄 Listen twice as much as you speak.",
+   "deed": "In a conversation today, ask a question and don’t interrupt the answer."
+  },
+  {
+   "day": 15,
+   "icon": "💡",
+   "tone": "motivating",
+   "title": "You are the light",
+   "ref": "Matthew 5:14",
+   "verse": "You are the light of the world. A city seated on a mountain cannot be hid.",
+   "thought": "It’s not about shining the brightest, it’s about not going out. Two weeks of sticking with it — that’s already light.",
+   "deed": "Share with someone something that made you happy recently."
+  },
+  {
+   "day": 16,
+   "icon": "🤍",
+   "tone": "reflective",
+   "title": "I forgive (I’ll try)",
+   "ref": "Colossians 3:13",
+   "verse": "Bearing with one another, and forgiving one another, if any have a complaint against another: even as the Lord hath forgiven you, so do you also.",
+   "thought": "Forgiveness isn’t pretending nothing happened. It’s deciding that what happened won’t run your life.",
+   "deed": "Pray for someone who hurt you, or simply wish them well."
+  },
+  {
+   "day": 17,
+   "icon": "🍪",
+   "tone": "funny",
+   "title": "Nothing is impossible",
+   "ref": "Luke 1:37",
+   "verse": "Because no word shall be impossible with God.",
+   "thought": "If God can work miracles, your “no sweets” resolution stands a chance too. Even at the office Christmas party. 🍪",
+   "deed": "Do something you’re “definitely not able to do”, even on a small scale."
+  },
+  {
+   "day": 18,
+   "icon": "🔨",
+   "tone": "reflective",
+   "title": "Joseph, fear not",
+   "ref": "Matthew 1:20",
+   "verse": "But while he thought on these things, behold the angel of the Lord appeared to him in his sleep, saying: Joseph, son of David, fear not to take unto thee Mary thy wife, for that which is conceived in her, is of the Holy Ghost.",
+   "thought": "Joseph doesn’t say a single word in the Gospels, yet he does everything that needs doing. Actions speak louder.",
+   "deed": "Help someone at home without being asked and without announcing it."
+  },
+  {
+   "day": 19,
+   "icon": "🧩",
+   "tone": "funny",
+   "title": "Instructions for happiness",
+   "ref": "1 Thessalonians 5:16-18",
+   "verse": "Always rejoice. Pray without ceasing. In all things give thanks; for this is the will of God in Christ Jesus concerning you all.",
+   "thought": "Three simple steps: rejoice, pray, give thanks. Easier than assembling an IKEA wardrobe. 😄",
+   "deed": "Before bed, give thanks for three things from today."
+  },
+  {
+   "day": 20,
+   "icon": "🙏",
+   "tone": "reflective",
+   "title": "Here I am",
+   "ref": "Luke 1:38",
+   "verse": "And Mary said: Behold the handmaid of the Lord; be it done to me according to thy word. And the angel departed from her.",
+   "thought": "“Be it done to me” — the bravest words of Advent. Saying yes to what can’t be planned.",
+   "deed": "Let go of one thing you can’t control today."
+  },
+  {
+   "day": 21,
+   "icon": "🌌",
+   "tone": "motivating",
+   "title": "The longest night",
+   "ref": "Luke 1:46-47",
+   "verse": "And Mary said: My soul doth magnify the Lord. And my spirit hath rejoiced in God my Saviour.",
+   "thought": "Today is (more or less) the shortest day of the year. From tomorrow on, there’ll only be more light. Literally and figuratively.",
+   "deed": "Sing or hum a Christmas carol today, even if you’re off-key."
+  },
+  {
+   "day": 22,
+   "icon": "🚪",
+   "tone": "funny",
+   "title": "Knock",
+   "ref": "Matthew 7:7",
+   "verse": "Ask, and it shall be given you: seek, and you shall find: knock, and it shall be opened to you.",
+   "thought": "Not every door opens right away. But the ones in this calendar somehow do, right? 😉",
+   "deed": "Ask someone for help, even with something small. That takes courage too."
+  },
+  {
+   "day": 23,
+   "icon": "❤️",
+   "tone": "reflective",
+   "title": "So much",
+   "ref": "John 3:16",
+   "verse": "For God so loved the world, as to give his only begotten Son; that whosoever believeth in him, may not perish, but may have life everlasting.",
+   "thought": "The whole Gospel in one sentence. Tomorrow we’ll remember that God didn’t come to perfect people, but to real ones.",
+   "deed": "Set an empty place at the table (a Polish Christmas Eve custom for the unexpected guest), or think of someone you could invite."
+  },
+  {
+   "day": 24,
+   "icon": "⭐",
+   "tone": "motivating",
+   "title": "Christmas Eve",
+   "ref": "Luke 2:10-11",
+   "verse": "And the angel said to them: Fear not; for, behold, I bring you good tidings of great joy, that shall be to all the people: For, this day, is born to you a Saviour, who is Christ the Lord, in the city of David.",
+   "thought": "You made it! No matter how much you ticked off, you got here. Find your note from day 1. Remember why you started?",
+   "deed": "Share the Christmas wafer (opłatek, a Polish tradition) with the person it’s hardest to share it with."
+  }
+ ]
+}

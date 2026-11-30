@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="pl" data-theme="cream" data-mode="advent">
+<head>
+  <meta charset="UTF-8">
+  <title>Advent</title>
+  <link rel="stylesheet" href="styles/base.css">
+  <link rel="stylesheet" href="styles/popup.css">
+</head>
+<body>
+  <div class="popup">
+    <header class="p-head">
+      <div class="p-brand">
+        <img src="icons/icon32.png" alt="" width="24" height="24">
+        <span class="p-title" id="p-title"></span>
+      </div>
+      <div id="p-streak" class="p-streak" hidden></div>
+    </header>
+    <p id="p-sub" class="muted small"></p>
+    <div id="p-list" class="res-list"></div>
+    <div id="p-actions" class="p-actions"></div>
+  </div>
+  <script type="module" src="popup.js"></script>
+</body>
+</html>

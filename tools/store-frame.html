@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<style>
+  @font-face { font-family: 'Berkshire Swash'; src: url('/assets/fonts/berkshire-swash-latin-ext-400-normal.woff2') format('woff2'); unicode-range: U+0100-02AF; }
+  @font-face { font-family: 'Berkshire Swash'; src: url('/assets/fonts/berkshire-swash-latin-400-normal.woff2') format('woff2'); unicode-range: U+0000-00FF, U+2000-206F; }
+  @font-face { font-family: 'Inter'; font-weight: 600; src: url('/assets/fonts/inter-latin-ext-600-normal.woff2') format('woff2'); unicode-range: U+0100-02AF; }
+  @font-face { font-family: 'Inter'; font-weight: 600; src: url('/assets/fonts/inter-latin-600-normal.woff2') format('woff2'); unicode-range: U+0000-00FF, U+2000-206F; }
+  html, body { margin: 0; width: 1280px; height: 800px; overflow: hidden; }
+  body { background: radial-gradient(circle at 20% 0%, #c0392b 0%, #7b1f17 55%, #4a120d 100%); font-family: Inter, sans-serif; position: relative; }
+  body.night { background: radial-gradient(circle at 20% 0%, #24407a 0%, #0f1d3d 60%, #070f22 100%); }
+  .stars { position: absolute; inset: 0; background-image: radial-gradient(#ffe7a3 1px, transparent 1.5px); background-size: 46px 46px; opacity: .25; }
+  .cap { position: absolute; top: 34px; left: 0; right: 0; text-align: center; color: #fff6dc; }
+  .cap h1 { font-family: 'Berkshire Swash', serif; font-weight: 400; font-size: 46px; margin: 0; text-shadow: 0 2px 0 rgba(0,0,0,.25); }
+  .cap p { margin: 6px 0 0; font-size: 20px; font-weight: 600; opacity: .9; }
+  .frame { position: absolute; left: 50%; top: 160px; transform: translateX(-50%); width: 1024px; height: 680px; border-radius: 18px 18px 0 0; overflow: hidden; box-shadow: 0 30px 80px rgba(0,0,0,.45); border: 6px solid rgba(255, 231, 163, .55); border-bottom: 0; background: #f6eedc; }
+  .frame iframe { width: 1280px; height: 850px; border: 0; zoom: .8; }
+  .frame.popup { width: 380px; height: 600px; top: 170px; border-radius: 18px; border-bottom: 6px solid rgba(255, 231, 163, .55); }
+  .frame.popup iframe { width: 360px; height: 580px; zoom: 1; }
+</style>
+</head>
+<body>
+  <div class="stars"></div>
+  <div class="cap"><h1 id="t"></h1><p id="s"></p></div>
+  <div class="frame" id="f"><iframe id="i"></iframe></div>
+  <script>
+    const q = new URLSearchParams(location.search);
+    document.getElementById('t').textContent = q.get('t') || '';
+    document.getElementById('s').textContent = q.get('s') || '';
+    if (q.get('night')) document.body.classList.add('night');
+    if (q.get('popup')) document.getElementById('f').classList.add('popup');
+    document.getElementById('i').src = q.get('src');
+    if (q.get('tile')) {
+      document.documentElement.style.cssText = 'width:440px;height:280px';
+      document.body.style.cssText = 'width:440px;height:280px';
+      document.getElementById('f').remove();
+      const c = document.querySelector('.cap');
+      c.style.cssText = 'top:0;bottom:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px';
+      const img = document.createElement('img');
+      img.src = '/icon512.png'; img.width = 110; img.height = 110;
+      img.style.filter = 'drop-shadow(0 8px 18px rgba(0,0,0,.4))';
+      c.prepend(img);
+      document.getElementById('t').style.fontSize = '30px';
+      document.getElementById('s').style.fontSize = '15px';
+    }
+  </script>
+</body>
+</html>

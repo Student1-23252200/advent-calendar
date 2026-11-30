@@ -1,0 +1,680 @@
+{
+  "extName": {
+    "message": "Kalendarz Adwentowy – Postanowienia i Nawyki"
+  },
+  "extShortName": {
+    "message": "Kalendarz Adwentowy"
+  },
+  "extDescription": {
+    "message": "Kalendarz adwentowy postanowień: codzienne okienko z niespodzianką, rosnąca choinka lub wieniec, serie i przypomnienia."
+  },
+  "appTitle": {
+    "message": "Kalendarz Postanowień"
+  },
+  "appShort": {
+    "message": "Adwent"
+  },
+  "skipToContent": {
+    "message": "Przejdź do treści"
+  },
+  "settings": {
+    "message": "Ustawienia"
+  },
+  "close": {
+    "message": "Zamknij"
+  },
+  "privacy": {
+    "message": "Prywatność"
+  },
+  "supportAuthor": {
+    "message": "Wesprzyj autora"
+  },
+  "yourCalendar": {
+    "message": "Twój kalendarz"
+  },
+  "calendarHint": {
+    "message": "Codziennie otwierasz jedno okienko. Bez podglądania! 😉"
+  },
+  "modeAdvent": {
+    "message": "Adwent"
+  },
+  "modeChristmas": {
+    "message": "Święta"
+  },
+  "modeAdventDesc": {
+    "message": "Czas czuwania i przygotowania: Słowo na dziś, myśl i dobry uczynek."
+  },
+  "modeChristmasDesc": {
+    "message": "Grudniowe wyzwanie nawyków: ciekawostki, humor i mini-wyzwania."
+  },
+  "switchMode": {
+    "message": "Przełącz tryb Adwent / Święta"
+  },
+  "dayXofY": {
+    "message": "Dzień $1 z $2"
+  },
+  "dayN": {
+    "message": "Dzień $1"
+  },
+  "christmasEveToday": {
+    "message": "Dziś Wigilia! ⭐"
+  },
+  "toChristmasEve_one": {
+    "message": "Do Wigilii: $1 dzień"
+  },
+  "toChristmasEve_few": {
+    "message": "Do Wigilii: $1 dni"
+  },
+  "toChristmasEve_many": {
+    "message": "Do Wigilii: $1 dni"
+  },
+  "toChristmasEve_other": {
+    "message": "Do Wigilii: $1 dnia"
+  },
+  "streakTitle": {
+    "message": "Seria zaliczonych dni z rzędu"
+  },
+  "streakDays_one": {
+    "message": "$1 dzień z rzędu"
+  },
+  "streakDays_few": {
+    "message": "$1 dni z rzędu"
+  },
+  "streakDays_many": {
+    "message": "$1 dni z rzędu"
+  },
+  "streakDays_other": {
+    "message": "$1 dnia z rzędu"
+  },
+  "todayResolutions": {
+    "message": "Dzisiejsze postanowienia"
+  },
+  "resolutionsThatDay": {
+    "message": "Postanowienia tego dnia"
+  },
+  "dayComplete": {
+    "message": "Dzień zaliczony! Brawo!"
+  },
+  "dayCompleteToast": {
+    "message": "Dzień zaliczony! Bombka na choince! 🎄"
+  },
+  "dayCompleteStreak": {
+    "message": "Dzień zaliczony! 🔥 $1"
+  },
+  "dayBackfilled": {
+    "message": "Dzień $1 uzupełniony"
+  },
+  "openTodayDoor": {
+    "message": "Otwórz dzisiejsze okienko"
+  },
+  "openCalendar": {
+    "message": "Otwórz kalendarz"
+  },
+  "addResolution": {
+    "message": "Dodaj postanowienie"
+  },
+  "addFirst": {
+    "message": "Dodaj pierwsze postanowienia"
+  },
+  "emptyText": {
+    "message": "Nie masz jeszcze postanowień. Wybierz kilka z gotowych propozycji albo wpisz własne."
+  },
+  "maxReached": {
+    "message": "Maksymalnie $1 postanowień. Mniej znaczy więcej! 😉"
+  },
+  "getReady": {
+    "message": "Przygotuj się"
+  },
+  "daysToStart_one": {
+    "message": "Start za $1 dzień"
+  },
+  "daysToStart_few": {
+    "message": "Start za $1 dni"
+  },
+  "daysToStart_many": {
+    "message": "Start za $1 dni"
+  },
+  "daysToStart_other": {
+    "message": "Start za $1 dnia"
+  },
+  "beforeHint": {
+    "message": "Kalendarz startuje 1 grudnia. Ustaw postanowienia już teraz, żeby wystartować z marszu."
+  },
+  "merryChristmas": {
+    "message": "Wesołych Świąt!"
+  },
+  "seeYouNextYear": {
+    "message": "Do zobaczenia w Adwencie"
+  },
+  "seasonOver": {
+    "message": "Kalendarz zakończony 🎉"
+  },
+  "seasonResult": {
+    "message": "Zaliczone dni: $1 z $2."
+  },
+  "seeSummary": {
+    "message": "Zobacz podsumowanie"
+  },
+  "offHint": {
+    "message": "Wróć w listopadzie, żeby przygotować postanowienia na nowy Adwent."
+  },
+  "edit": {
+    "message": "Edytuj"
+  },
+  "editX": {
+    "message": "Edytuj: $1"
+  },
+  "yourTree": {
+    "message": "Twoja choinka"
+  },
+  "yourWreath": {
+    "message": "Twój wieniec"
+  },
+  "vizTreeAria": {
+    "message": "Choinka: $1 bombek za zaliczone dni"
+  },
+  "vizWreathAria": {
+    "message": "Wieniec adwentowy: zapalone świece: $1, jagody za zaliczone dni: $2"
+  },
+  "statRate": {
+    "message": "Skuteczność"
+  },
+  "statRateHint": {
+    "message": "Odhaczone postanowienia z dni, które już minęły"
+  },
+  "statStreak": {
+    "message": "Seria"
+  },
+  "statBest": {
+    "message": "Najdłuższa seria"
+  },
+  "statDays": {
+    "message": "Zaliczone dni"
+  },
+  "statDoors": {
+    "message": "Okienka"
+  },
+  "showDetails": {
+    "message": "Pokaż szczegóły postanowień"
+  },
+  "hideDetails": {
+    "message": "Ukryj szczegóły"
+  },
+  "reviewTitle": {
+    "message": "Podoba Ci się kalendarz?"
+  },
+  "reviewText": {
+    "message": "Pięć dni z rzędu, super! Ocena w Chrome Web Store bardzo pomaga innym znaleźć ten kalendarz."
+  },
+  "reviewCta": {
+    "message": "Oceń w sklepie"
+  },
+  "later": {
+    "message": "Później"
+  },
+  "noThanks": {
+    "message": "Nie, dzięki"
+  },
+  "maybeLater": {
+    "message": "Może później"
+  },
+  "supportTitle": {
+    "message": "Postaw mi pierniczka 🍪"
+  },
+  "supportText": {
+    "message": "Ten kalendarz robi jedna osoba po godzinach, bez reklam i bez zbierania danych. Jeśli pomaga Ci wytrwać, możesz wesprzeć jego rozwój."
+  },
+  "supportCookie": {
+    "message": "Pierniczek"
+  },
+  "supportCocoa": {
+    "message": "Kubek kakao"
+  },
+  "supportTree": {
+    "message": "Cała choinka"
+  },
+  "supportFooter": {
+    "message": "Dziękuję! Każde wsparcie to nowe okienka w przyszłym roku. 🎁"
+  },
+  "dayN_label": {
+    "message": "Dzień"
+  },
+  "door_future": {
+    "message": "zamknięte, jeszcze nie teraz"
+  },
+  "door_today": {
+    "message": "dzisiejsze okienko, gotowe do otwarcia"
+  },
+  "door_open": {
+    "message": "otwarte"
+  },
+  "door_past": {
+    "message": "nieotwarte"
+  },
+  "doneOfTotal": {
+    "message": "$1 z $2 postanowień"
+  },
+  "doorLockedAdvent": {
+    "message": "Cierpliwości, Adwent to czas czekania. 😉 Otworzysz $1."
+  },
+  "doorLockedChristmas": {
+    "message": "Ej, bez podglądania! 🎁 Otworzysz $1."
+  },
+  "inDays_one": {
+    "message": "jutro"
+  },
+  "inDays_few": {
+    "message": "za $1 dni"
+  },
+  "inDays_many": {
+    "message": "za $1 dni"
+  },
+  "inDays_other": {
+    "message": "za $1 dnia"
+  },
+  "deedOfDay": {
+    "message": "Uczynek dnia"
+  },
+  "challengeOfDay": {
+    "message": "Wyzwanie dnia"
+  },
+  "backfillNote": {
+    "message": "Uzupełniasz dzień $1. Zdarza się każdemu!"
+  },
+  "backfilledMark": {
+    "message": "Ten dzień był uzupełniany później."
+  },
+  "done": {
+    "message": "Gotowe"
+  },
+  "newResolution": {
+    "message": "Nowe postanowienie"
+  },
+  "editResolution": {
+    "message": "Edytuj postanowienie"
+  },
+  "resolutionPlaceholder": {
+    "message": "np. Bez słodyczy"
+  },
+  "resolutionName": {
+    "message": "Nazwa postanowienia"
+  },
+  "pickEmoji": {
+    "message": "Ikona"
+  },
+  "pickColor": {
+    "message": "Kolor"
+  },
+  "colorN": {
+    "message": "Kolor $1"
+  },
+  "add": {
+    "message": "Dodaj"
+  },
+  "save": {
+    "message": "Zapisz"
+  },
+  "remove": {
+    "message": "Usuń"
+  },
+  "moveUp": {
+    "message": "Przesuń wyżej"
+  },
+  "moveDown": {
+    "message": "Przesuń niżej"
+  },
+  "undo": {
+    "message": "Cofnij"
+  },
+  "resolutionRemoved": {
+    "message": "Usunięto „$1”"
+  },
+  "whatsNewTitle": {
+    "message": "Nowa, świąteczna wersja! 🎄"
+  },
+  "wn1": {
+    "message": "🎁 Okienka z codzienną niespodzianką"
+  },
+  "wn2": {
+    "message": "🎄 Choinka lub 🕯️ wieniec rosnące z Twoimi postępami"
+  },
+  "wn3": {
+    "message": "🔥 Serie i uczciwe statystyki"
+  },
+  "wn4": {
+    "message": "⚡ Szybkie odhaczanie z paska przeglądarki i przypomnienia"
+  },
+  "wn5": {
+    "message": "📸 Podsumowanie do udostępnienia w Wigilię"
+  },
+  "newSeasonTitle": {
+    "message": "Adwent $1 tuż-tuż!"
+  },
+  "newSeasonText": {
+    "message": "Nowy rok, nowe okienka. Kontynuujesz zeszłoroczne postanowienia czy zaczynasz od nowa?"
+  },
+  "carryNote": {
+    "message": "Mamy Twoje dotychczasowe postanowienia ($1). Za chwilę zdecydujesz, które zostawić."
+  },
+  "letsGo": {
+    "message": "Zaczynamy"
+  },
+  "next": {
+    "message": "Dalej"
+  },
+  "back": {
+    "message": "Wstecz"
+  },
+  "start": {
+    "message": "Start!"
+  },
+  "onbModeTitle": {
+    "message": "Jaki ma być Twój grudzień?"
+  },
+  "onbModeText": {
+    "message": "Tryb zmienia treść okienek i wygląd. Możesz go zmienić w każdej chwili."
+  },
+  "onbResTitle": {
+    "message": "Twoje postanowienia"
+  },
+  "onbResText": {
+    "message": "Wybierz 2–4 na dobry start. Lepiej mniej, a wytrwale!"
+  },
+  "onbResTextCarry": {
+    "message": "Zaznaczyliśmy Twoje dotychczasowe postanowienia. Zostaw je, odznacz albo dodaj nowe."
+  },
+  "onbResHint": {
+    "message": "Ikonę i kolor zmienisz później w edycji (✎)."
+  },
+  "customPlaceholder": {
+    "message": "Własne postanowienie…"
+  },
+  "pickedCount": {
+    "message": "Wybrane: $1 (możesz jeszcze $2)"
+  },
+  "onbRemTitle": {
+    "message": "Przypomnienie"
+  },
+  "onbRemText": {
+    "message": "Jedno delikatne powiadomienie dziennie i tylko wtedy, gdy coś zostało do odhaczenia."
+  },
+  "reminderEnable": {
+    "message": "Przypominaj mi codziennie"
+  },
+  "reminderTime": {
+    "message": "Godzina przypomnienia"
+  },
+  "reminderHint": {
+    "message": "Powiadomienie pojawi się tylko w dni, gdy coś zostało do odhaczenia."
+  },
+  "onbDoneTitle": {
+    "message": "Wszystko gotowe! ✨"
+  },
+  "onbDoneText": {
+    "message": "Otwórz dzisiejsze okienko i odhacz pierwsze postanowienia."
+  },
+  "onbDoneBefore_one": {
+    "message": "Pierwsze okienko otworzysz jutro!"
+  },
+  "onbDoneBefore_few": {
+    "message": "Pierwsze okienko otworzysz za $1 dni."
+  },
+  "onbDoneBefore_many": {
+    "message": "Pierwsze okienko otworzysz za $1 dni."
+  },
+  "onbDoneBefore_other": {
+    "message": "Pierwsze okienko otworzysz za $1 dnia."
+  },
+  "pinHint": {
+    "message": "Przypnij ikonę rozszerzenia (🧩 → 📌), żeby odhaczać jednym kliknięciem."
+  },
+  "mode": {
+    "message": "Tryb"
+  },
+  "language": {
+    "message": "Język"
+  },
+  "langAuto": {
+    "message": "Automatycznie"
+  },
+  "theme": {
+    "message": "Motyw"
+  },
+  "themeCream": {
+    "message": "Kremowy"
+  },
+  "themeNight": {
+    "message": "Cicha noc"
+  },
+  "themeAuto": {
+    "message": "Systemowy"
+  },
+  "progressViz": {
+    "message": "Wizualizacja postępu"
+  },
+  "vizAuto": {
+    "message": "Według trybu"
+  },
+  "vizTree": {
+    "message": "Choinka"
+  },
+  "vizWreath": {
+    "message": "Wieniec adwentowy"
+  },
+  "doorOrderLabel": {
+    "message": "Kolejność okienek"
+  },
+  "doorShuffled": {
+    "message": "Losowa (jak w prawdziwym kalendarzu)"
+  },
+  "doorSequential": {
+    "message": "Po kolei"
+  },
+  "snow": {
+    "message": "Padający śnieg"
+  },
+  "sounds": {
+    "message": "Dźwięki"
+  },
+  "setGeneral": {
+    "message": "Ogólne"
+  },
+  "setLook": {
+    "message": "Wygląd"
+  },
+  "setReminders": {
+    "message": "Przypomnienia"
+  },
+  "setBehaviour": {
+    "message": "Zasady"
+  },
+  "allowBackfill": {
+    "message": "Pozwól uzupełniać minione dni"
+  },
+  "archived": {
+    "message": "Usunięte postanowienia"
+  },
+  "restore": {
+    "message": "Przywróć"
+  },
+  "delete": {
+    "message": "Usuń na zawsze"
+  },
+  "deleteForever": {
+    "message": "Usunąć na zawsze?"
+  },
+  "deleteForeverText": {
+    "message": "„$1” i jego historia zostaną usunięte. Tego nie da się cofnąć."
+  },
+  "cancel": {
+    "message": "Anuluj"
+  },
+  "setData": {
+    "message": "Dane"
+  },
+  "exportData": {
+    "message": "Kopia zapasowa"
+  },
+  "importData": {
+    "message": "Przywróć z kopii"
+  },
+  "importConfirm": {
+    "message": "Dane z pliku zastąpią obecne. Kontynuować?"
+  },
+  "importOk": {
+    "message": "Przywrócono dane"
+  },
+  "importFail": {
+    "message": "Nie udało się wczytać pliku"
+  },
+  "resetSeason": {
+    "message": "Wyczyść ten sezon"
+  },
+  "resetWord": {
+    "message": "USUŃ"
+  },
+  "resetConfirm": {
+    "message": "Wszystkie postanowienia i odhaczenia z tego sezonu zostaną usunięte. Wpisz $1, aby potwierdzić."
+  },
+  "privacyNote": {
+    "message": "🔒 Twoje dane zostają tylko w tej przeglądarce. Zero reklam, zero śledzenia."
+  },
+  "setAbout": {
+    "message": "O aplikacji"
+  },
+  "replayOnboarding": {
+    "message": "Pokaż wprowadzenie"
+  },
+  "finaleEyebrowAdvent": {
+    "message": "Wigilia · Podsumowanie Adwentu"
+  },
+  "finaleEyebrowChristmas": {
+    "message": "Wigilia · Twój grudzień"
+  },
+  "finaleHeadline": {
+    "message": "$1 z $2 dni zaliczonych!"
+  },
+  "finaleGreat": {
+    "message": "Niesamowita wytrwałość. Jesteś gwiazdą tej choinki! ⭐"
+  },
+  "finaleGood": {
+    "message": "Piękna droga! Każdy zaliczony dzień się liczy."
+  },
+  "finaleOk": {
+    "message": "Najważniejsze to wyruszyć w drogę. Za rok będzie jeszcze lepiej!"
+  },
+  "shareTitle": {
+    "message": "Twoja karta do udostępnienia"
+  },
+  "shareHint": {
+    "message": "Pobierz i wrzuć na Instagram, Facebook albo wyślij bliskim."
+  },
+  "yourNameOptional": {
+    "message": "Twoje imię (opcjonalnie)"
+  },
+  "shareCardAlt": {
+    "message": "Podgląd karty z podsumowaniem"
+  },
+  "downloadCard": {
+    "message": "Pobierz"
+  },
+  "copyCard": {
+    "message": "Kopiuj obraz"
+  },
+  "copyMessage": {
+    "message": "Kopiuj wiadomość"
+  },
+  "copied": {
+    "message": "Skopiowano!"
+  },
+  "copyFail": {
+    "message": "Nie udało się skopiować"
+  },
+  "shareTitleAdvent": {
+    "message": "Mój Adwent"
+  },
+  "shareTitleChristmas": {
+    "message": "Mój grudzień"
+  },
+  "shareBest": {
+    "message": "Najlepsze postanowienie: $1"
+  },
+  "shareSub": {
+    "message": "Kalendarz postanowień adwentowych"
+  },
+  "shareFooter": {
+    "message": "Kalendarz Adwentowy – Postanowienia i Nawyki · Chrome Web Store"
+  },
+  "shareMessage": {
+    "message": "Mój Adwent: $1 z $2 dni zaliczonych! 🎄 Spróbuj w przyszłym roku: $3"
+  },
+  "resolutionsLeft_one": {
+    "message": "$1 postanowienie"
+  },
+  "resolutionsLeft_few": {
+    "message": "$1 postanowienia"
+  },
+  "resolutionsLeft_many": {
+    "message": "$1 postanowień"
+  },
+  "resolutionsLeft_other": {
+    "message": "$1 postanowienia"
+  },
+  "notifStreak": {
+    "message": "🔥 Nie przerywaj serii: $1! Zostało jeszcze trochę do odhaczenia."
+  },
+  "notifDoor": {
+    "message": "🎁 Twoje okienko czeka, a do odhaczenia: $1."
+  },
+  "notifAdvent": {
+    "message": "Chwila dla siebie: zostało Ci $1. 🕯️"
+  },
+  "notifChristmas": {
+    "message": "Renifery już po treningu, a Ty? 😉 Zostało: $1."
+  },
+  "tpl_prayer": {
+    "message": "Codzienna modlitwa"
+  },
+  "tpl_rorate": {
+    "message": "Roraty"
+  },
+  "tpl_scripture": {
+    "message": "Fragment Pisma"
+  },
+  "tpl_no_sweets": {
+    "message": "Bez słodyczy"
+  },
+  "tpl_social_fast": {
+    "message": "Post od social mediów"
+  },
+  "tpl_good_deed": {
+    "message": "Dobry uczynek"
+  },
+  "tpl_reconcile": {
+    "message": "Telefon do bliskich"
+  },
+  "tpl_no_complaining": {
+    "message": "Bez narzekania"
+  },
+  "tpl_steps": {
+    "message": "10 000 kroków"
+  },
+  "tpl_water": {
+    "message": "2 litry wody"
+  },
+  "tpl_social_limit": {
+    "message": "Max 1 h social mediów"
+  },
+  "tpl_reading": {
+    "message": "15 minut czytania"
+  },
+  "tpl_silence": {
+    "message": "5 minut ciszy"
+  },
+  "tpl_sleep": {
+    "message": "Sen przed 23:00"
+  },
+  "tpl_kindness": {
+    "message": "Mała uprzejmość"
+  }
+}

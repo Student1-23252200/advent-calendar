@@ -1,0 +1,644 @@
+{
+  "extName": {
+    "message": "Advent Calendar – Resolutions & Habit Tracker"
+  },
+  "extShortName": {
+    "message": "Advent Calendar"
+  },
+  "extDescription": {
+    "message": "Advent calendar for your resolutions: a daily door with a surprise, a growing tree or wreath, streaks and reminders."
+  },
+  "appTitle": {
+    "message": "Advent Resolutions"
+  },
+  "appShort": {
+    "message": "Advent"
+  },
+  "skipToContent": {
+    "message": "Skip to content"
+  },
+  "settings": {
+    "message": "Settings"
+  },
+  "close": {
+    "message": "Close"
+  },
+  "privacy": {
+    "message": "Privacy"
+  },
+  "supportAuthor": {
+    "message": "Support the author"
+  },
+  "yourCalendar": {
+    "message": "Your calendar"
+  },
+  "calendarHint": {
+    "message": "Open one door every day. No peeking! 😉"
+  },
+  "modeAdvent": {
+    "message": "Advent"
+  },
+  "modeChristmas": {
+    "message": "Christmas"
+  },
+  "modeAdventDesc": {
+    "message": "A season of waiting and preparation: daily Scripture, a thought and a good deed."
+  },
+  "modeChristmasDesc": {
+    "message": "A December habit challenge: fun facts, humour and mini-challenges."
+  },
+  "switchMode": {
+    "message": "Switch Advent / Christmas mode"
+  },
+  "dayXofY": {
+    "message": "Day $1 of $2"
+  },
+  "dayN": {
+    "message": "Day $1"
+  },
+  "christmasEveToday": {
+    "message": "It’s Christmas Eve! ⭐"
+  },
+  "toChristmasEve_one": {
+    "message": "$1 day until Christmas Eve"
+  },
+  "toChristmasEve_other": {
+    "message": "$1 days until Christmas Eve"
+  },
+  "streakTitle": {
+    "message": "Streak of completed days in a row"
+  },
+  "streakDays_one": {
+    "message": "$1 day in a row"
+  },
+  "streakDays_other": {
+    "message": "$1 days in a row"
+  },
+  "todayResolutions": {
+    "message": "Today’s resolutions"
+  },
+  "resolutionsThatDay": {
+    "message": "Resolutions that day"
+  },
+  "dayComplete": {
+    "message": "Day complete! Well done!"
+  },
+  "dayCompleteToast": {
+    "message": "Day complete! A new ornament on your tree! 🎄"
+  },
+  "dayCompleteStreak": {
+    "message": "Day complete! 🔥 $1"
+  },
+  "dayBackfilled": {
+    "message": "Day $1 filled in"
+  },
+  "openTodayDoor": {
+    "message": "Open today’s door"
+  },
+  "openCalendar": {
+    "message": "Open calendar"
+  },
+  "addResolution": {
+    "message": "Add resolution"
+  },
+  "addFirst": {
+    "message": "Add your first resolutions"
+  },
+  "emptyText": {
+    "message": "No resolutions yet. Pick a few suggestions or write your own."
+  },
+  "maxReached": {
+    "message": "Up to $1 resolutions. Less is more! 😉"
+  },
+  "getReady": {
+    "message": "Get ready"
+  },
+  "daysToStart_one": {
+    "message": "Starts in $1 day"
+  },
+  "daysToStart_other": {
+    "message": "Starts in $1 days"
+  },
+  "beforeHint": {
+    "message": "The calendar starts on December 1st. Set your resolutions now so you can hit the ground running."
+  },
+  "merryChristmas": {
+    "message": "Merry Christmas!"
+  },
+  "seeYouNextYear": {
+    "message": "See you in Advent"
+  },
+  "seasonOver": {
+    "message": "Calendar complete 🎉"
+  },
+  "seasonResult": {
+    "message": "Completed days: $1 of $2."
+  },
+  "seeSummary": {
+    "message": "See your summary"
+  },
+  "offHint": {
+    "message": "Come back in November to prepare resolutions for the next Advent."
+  },
+  "edit": {
+    "message": "Edit"
+  },
+  "editX": {
+    "message": "Edit: $1"
+  },
+  "yourTree": {
+    "message": "Your tree"
+  },
+  "yourWreath": {
+    "message": "Your wreath"
+  },
+  "vizTreeAria": {
+    "message": "Tree: $1 ornaments for completed days"
+  },
+  "vizWreathAria": {
+    "message": "Advent wreath: $1 candles lit, $2 berries for completed days"
+  },
+  "statRate": {
+    "message": "Success"
+  },
+  "statRateHint": {
+    "message": "Checked resolutions out of the days so far"
+  },
+  "statStreak": {
+    "message": "Streak"
+  },
+  "statBest": {
+    "message": "Best streak"
+  },
+  "statDays": {
+    "message": "Days done"
+  },
+  "statDoors": {
+    "message": "Doors"
+  },
+  "showDetails": {
+    "message": "Show resolution details"
+  },
+  "hideDetails": {
+    "message": "Hide details"
+  },
+  "reviewTitle": {
+    "message": "Enjoying the calendar?"
+  },
+  "reviewText": {
+    "message": "Five days in a row, amazing! A Chrome Web Store rating really helps others find this calendar."
+  },
+  "reviewCta": {
+    "message": "Rate it"
+  },
+  "later": {
+    "message": "Later"
+  },
+  "noThanks": {
+    "message": "No, thanks"
+  },
+  "maybeLater": {
+    "message": "Maybe later"
+  },
+  "supportTitle": {
+    "message": "Buy me a gingerbread cookie 🍪"
+  },
+  "supportText": {
+    "message": "This calendar is made by one person after hours, with no ads and no data collection. If it helps you keep going, you can support it."
+  },
+  "supportCookie": {
+    "message": "Cookie"
+  },
+  "supportCocoa": {
+    "message": "Hot cocoa"
+  },
+  "supportTree": {
+    "message": "A whole tree"
+  },
+  "supportFooter": {
+    "message": "Thank you! Every bit of support means new doors next year. 🎁"
+  },
+  "dayN_label": {
+    "message": "Day"
+  },
+  "door_future": {
+    "message": "locked, not yet"
+  },
+  "door_today": {
+    "message": "today’s door, ready to open"
+  },
+  "door_open": {
+    "message": "opened"
+  },
+  "door_past": {
+    "message": "not opened yet"
+  },
+  "doneOfTotal": {
+    "message": "$1 of $2 resolutions"
+  },
+  "doorLockedAdvent": {
+    "message": "Patience, Advent is a time of waiting. 😉 Opens $1."
+  },
+  "doorLockedChristmas": {
+    "message": "Hey, no peeking! 🎁 Opens $1."
+  },
+  "inDays_one": {
+    "message": "tomorrow"
+  },
+  "inDays_other": {
+    "message": "in $1 days"
+  },
+  "deedOfDay": {
+    "message": "Good deed of the day"
+  },
+  "challengeOfDay": {
+    "message": "Challenge of the day"
+  },
+  "backfillNote": {
+    "message": "You’re filling in day $1. It happens to everyone!"
+  },
+  "backfilledMark": {
+    "message": "This day was filled in later."
+  },
+  "done": {
+    "message": "Done"
+  },
+  "newResolution": {
+    "message": "New resolution"
+  },
+  "editResolution": {
+    "message": "Edit resolution"
+  },
+  "resolutionPlaceholder": {
+    "message": "e.g. No sweets"
+  },
+  "resolutionName": {
+    "message": "Resolution name"
+  },
+  "pickEmoji": {
+    "message": "Icon"
+  },
+  "pickColor": {
+    "message": "Colour"
+  },
+  "colorN": {
+    "message": "Colour $1"
+  },
+  "add": {
+    "message": "Add"
+  },
+  "save": {
+    "message": "Save"
+  },
+  "remove": {
+    "message": "Remove"
+  },
+  "moveUp": {
+    "message": "Move up"
+  },
+  "moveDown": {
+    "message": "Move down"
+  },
+  "undo": {
+    "message": "Undo"
+  },
+  "resolutionRemoved": {
+    "message": "Removed “$1”"
+  },
+  "whatsNewTitle": {
+    "message": "A brand new festive version! 🎄"
+  },
+  "wn1": {
+    "message": "🎁 Doors with a daily surprise"
+  },
+  "wn2": {
+    "message": "🎄 A tree or 🕯️ wreath that grows with your progress"
+  },
+  "wn3": {
+    "message": "🔥 Streaks and honest stats"
+  },
+  "wn4": {
+    "message": "⚡ Quick check-in from the toolbar and reminders"
+  },
+  "wn5": {
+    "message": "📸 A shareable summary on Christmas Eve"
+  },
+  "newSeasonTitle": {
+    "message": "Advent $1 is here!"
+  },
+  "newSeasonText": {
+    "message": "New year, new doors. Keep last year’s resolutions or start fresh?"
+  },
+  "carryNote": {
+    "message": "We kept your previous resolutions ($1). You’ll choose which to keep in a moment."
+  },
+  "letsGo": {
+    "message": "Let’s go"
+  },
+  "next": {
+    "message": "Next"
+  },
+  "back": {
+    "message": "Back"
+  },
+  "start": {
+    "message": "Start!"
+  },
+  "onbModeTitle": {
+    "message": "What kind of December?"
+  },
+  "onbModeText": {
+    "message": "The mode changes what’s behind the doors and the look. You can switch any time."
+  },
+  "onbResTitle": {
+    "message": "Your resolutions"
+  },
+  "onbResText": {
+    "message": "Pick 2–4 to start. Fewer, but steady!"
+  },
+  "onbResTextCarry": {
+    "message": "Your previous resolutions are selected. Keep them, unselect, or add new ones."
+  },
+  "onbResHint": {
+    "message": "You can change the icon and colour later (✎)."
+  },
+  "customPlaceholder": {
+    "message": "Your own resolution…"
+  },
+  "pickedCount": {
+    "message": "Selected: $1 (up to $2)"
+  },
+  "onbRemTitle": {
+    "message": "Reminder"
+  },
+  "onbRemText": {
+    "message": "One gentle notification a day, only if something is left to check."
+  },
+  "reminderEnable": {
+    "message": "Remind me daily"
+  },
+  "reminderTime": {
+    "message": "Reminder time"
+  },
+  "reminderHint": {
+    "message": "You’ll only be notified on days with unchecked resolutions."
+  },
+  "onbDoneTitle": {
+    "message": "All set! ✨"
+  },
+  "onbDoneText": {
+    "message": "Open today’s door and check off your first resolutions."
+  },
+  "onbDoneBefore_one": {
+    "message": "You’ll open the first door tomorrow!"
+  },
+  "onbDoneBefore_other": {
+    "message": "You’ll open the first door in $1 days."
+  },
+  "pinHint": {
+    "message": "Pin the extension icon (🧩 → 📌) to check in with one click."
+  },
+  "mode": {
+    "message": "Mode"
+  },
+  "language": {
+    "message": "Language"
+  },
+  "langAuto": {
+    "message": "Automatic"
+  },
+  "theme": {
+    "message": "Theme"
+  },
+  "themeCream": {
+    "message": "Cream"
+  },
+  "themeNight": {
+    "message": "Silent night"
+  },
+  "themeAuto": {
+    "message": "System"
+  },
+  "progressViz": {
+    "message": "Progress visual"
+  },
+  "vizAuto": {
+    "message": "By mode"
+  },
+  "vizTree": {
+    "message": "Tree"
+  },
+  "vizWreath": {
+    "message": "Advent wreath"
+  },
+  "doorOrderLabel": {
+    "message": "Door order"
+  },
+  "doorShuffled": {
+    "message": "Shuffled (like a real calendar)"
+  },
+  "doorSequential": {
+    "message": "In order"
+  },
+  "snow": {
+    "message": "Falling snow"
+  },
+  "sounds": {
+    "message": "Sounds"
+  },
+  "setGeneral": {
+    "message": "General"
+  },
+  "setLook": {
+    "message": "Appearance"
+  },
+  "setReminders": {
+    "message": "Reminders"
+  },
+  "setBehaviour": {
+    "message": "Rules"
+  },
+  "allowBackfill": {
+    "message": "Allow filling in past days"
+  },
+  "archived": {
+    "message": "Removed resolutions"
+  },
+  "restore": {
+    "message": "Restore"
+  },
+  "delete": {
+    "message": "Delete forever"
+  },
+  "deleteForever": {
+    "message": "Delete forever?"
+  },
+  "deleteForeverText": {
+    "message": "“$1” and its history will be deleted. This can’t be undone."
+  },
+  "cancel": {
+    "message": "Cancel"
+  },
+  "setData": {
+    "message": "Data"
+  },
+  "exportData": {
+    "message": "Back up"
+  },
+  "importData": {
+    "message": "Restore backup"
+  },
+  "importConfirm": {
+    "message": "Data from the file will replace the current data. Continue?"
+  },
+  "importOk": {
+    "message": "Data restored"
+  },
+  "importFail": {
+    "message": "Couldn’t read the file"
+  },
+  "resetSeason": {
+    "message": "Reset this season"
+  },
+  "resetWord": {
+    "message": "DELETE"
+  },
+  "resetConfirm": {
+    "message": "All resolutions and check-ins of this season will be deleted. Type $1 to confirm."
+  },
+  "privacyNote": {
+    "message": "🔒 Your data stays in this browser only. No ads, no tracking."
+  },
+  "setAbout": {
+    "message": "About"
+  },
+  "replayOnboarding": {
+    "message": "Show intro again"
+  },
+  "finaleEyebrowAdvent": {
+    "message": "Christmas Eve · Your Advent"
+  },
+  "finaleEyebrowChristmas": {
+    "message": "Christmas Eve · Your December"
+  },
+  "finaleHeadline": {
+    "message": "$1 of $2 days completed!"
+  },
+  "finaleGreat": {
+    "message": "Incredible perseverance. You’re the star on top! ⭐"
+  },
+  "finaleGood": {
+    "message": "A beautiful journey! Every completed day counts."
+  },
+  "finaleOk": {
+    "message": "What matters is that you set out. Next year will be even better!"
+  },
+  "shareTitle": {
+    "message": "Your shareable card"
+  },
+  "shareHint": {
+    "message": "Download it and post it or send it to your loved ones."
+  },
+  "yourNameOptional": {
+    "message": "Your name (optional)"
+  },
+  "shareCardAlt": {
+    "message": "Summary card preview"
+  },
+  "downloadCard": {
+    "message": "Download"
+  },
+  "copyCard": {
+    "message": "Copy image"
+  },
+  "copyMessage": {
+    "message": "Copy message"
+  },
+  "copied": {
+    "message": "Copied!"
+  },
+  "copyFail": {
+    "message": "Copy failed"
+  },
+  "shareTitleAdvent": {
+    "message": "My Advent"
+  },
+  "shareTitleChristmas": {
+    "message": "My December"
+  },
+  "shareBest": {
+    "message": "Best resolution: $1"
+  },
+  "shareSub": {
+    "message": "Advent resolutions calendar"
+  },
+  "shareFooter": {
+    "message": "Advent Calendar – Resolutions & Habit Tracker · Chrome Web Store"
+  },
+  "shareMessage": {
+    "message": "My Advent: $1 of $2 days completed! 🎄 Try it next year: $3"
+  },
+  "resolutionsLeft_one": {
+    "message": "$1 resolution"
+  },
+  "resolutionsLeft_other": {
+    "message": "$1 resolutions"
+  },
+  "notifStreak": {
+    "message": "🔥 Don’t break your streak: $1! A few things left to check."
+  },
+  "notifDoor": {
+    "message": "🎁 Your door is waiting, and left to check: $1."
+  },
+  "notifAdvent": {
+    "message": "A moment for yourself: $1 left. 🕯️"
+  },
+  "notifChristmas": {
+    "message": "The reindeer have trained already, have you? 😉 Left: $1."
+  },
+  "tpl_prayer": {
+    "message": "Daily prayer"
+  },
+  "tpl_rorate": {
+    "message": "Rorate Mass"
+  },
+  "tpl_scripture": {
+    "message": "Read Scripture"
+  },
+  "tpl_no_sweets": {
+    "message": "No sweets"
+  },
+  "tpl_social_fast": {
+    "message": "Social media fast"
+  },
+  "tpl_good_deed": {
+    "message": "A good deed"
+  },
+  "tpl_reconcile": {
+    "message": "Call a loved one"
+  },
+  "tpl_no_complaining": {
+    "message": "No complaining"
+  },
+  "tpl_steps": {
+    "message": "10,000 steps"
+  },
+  "tpl_water": {
+    "message": "2 litres of water"
+  },
+  "tpl_social_limit": {
+    "message": "Max 1 h of social media"
+  },
+  "tpl_reading": {
+    "message": "15 minutes of reading"
+  },
+  "tpl_silence": {
+    "message": "5 minutes of silence"
+  },
+  "tpl_sleep": {
+    "message": "Bed before 11 pm"
+  },
+  "tpl_kindness": {
+    "message": "A small kindness"
+  }
+}

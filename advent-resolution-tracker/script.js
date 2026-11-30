@@ -15,9 +15,9 @@ document.addEventListener('DOMContentLoaded', () => {
     const colorTriggerBtn = document.getElementById('color-trigger');
     const addResBtn = document.getElementById('add-resolution-btn');
 
+
     // Modal Elements
     const dayModal = document.getElementById('day-modal');
-    const closeDayModalBtn = document.getElementById('close-day-modal');
     const modalDayTitle = document.getElementById('modal-day-title');
     const modalResList = document.getElementById('modal-resolutions-list');
     const closeDayModalDoneBtn = document.getElementById('close-day-modal-btn');
@@ -62,9 +62,11 @@ document.addEventListener('DOMContentLoaded', () => {
     updateColorTrigger();
 
     // Event Listeners
+
+
     addResBtn.addEventListener('click', addResolution);
-    // Day Modal Listeners - Handled via inline onclick in HTML for robustness
-    // closeDayModalBtn & closeDayModalDoneBtn listeners removed
+    // Day Modal Listeners
+    closeDayModalDoneBtn.addEventListener('click', () => dayModal.classList.add('hidden'));
 
     // Add Modal Listeners
     openAddModalBtn.addEventListener('click', () => {
@@ -289,6 +291,7 @@ document.addEventListener('DOMContentLoaded', () => {
             dayBox.className = 'day-box';
 
             // Highlight current day
+            // STRICT CHECK: Only highlight if current month is December (0-indexed 11)
             if (currentMonth === 11 && currentDate === i) {
                 dayBox.classList.add('current-day');
             }

@@ -1,0 +1,249 @@
+{
+ "meta": {
+  "mode": "advent",
+  "lang": "pl",
+  "bible": "Biblia Jakuba Wujka (wyd. 1923), domena publiczna, źródło: Wikiźródła"
+ },
+ "days": [
+  {
+   "day": 1,
+   "icon": "🛤️",
+   "tone": "motivating",
+   "title": "Ruszamy!",
+   "ref": "Iz 40,3",
+   "verse": "Głos wołającego na puszczy: Gotujcie drogę Pańską, proste czyńcie na puszczy ścieżki Boga naszego.",
+   "thought": "Przygotowanie drogi zaczyna się od jednego kroku. Twój właśnie się zaczął. Nie musisz być gotowy, wystarczy, że jesteś w drodze.",
+   "deed": "Napisz na kartce, po co Ci ten Adwent. Schowaj ją do 24 grudnia."
+  },
+  {
+   "day": 2,
+   "icon": "⏰",
+   "tone": "reflective",
+   "title": "Nie przysypiaj",
+   "ref": "Mt 24,42",
+   "verse": "Czujcież tedy; albowiem nie wiecie, któréj godziny wasz Pan przyjdzie.",
+   "thought": "Czuwanie to nie nerwowe zerkanie na zegarek. To uważność na to, co ważne, zanim stanie się pilne.",
+   "deed": "Odłóż dziś telefon na pierwsze 15 minut po przebudzeniu."
+  },
+  {
+   "day": 3,
+   "icon": "🌅",
+   "tone": "reflective",
+   "title": "Świt jest bliżej",
+   "ref": "Rz 13,12",
+   "verse": "Noc przeminęła, a dzień się przybliżył. Odrzućmyż tedy uczynki ciemności a obleczmy się w zbroję światłości.",
+   "thought": "Grudzień ma najdłuższe noce w roku, a mimo to każdy dzień przybliża nas do światła. Z postanowieniami jest tak samo.",
+   "deed": "Zapal dziś świeczkę przy kolacji, tak bez okazji."
+  },
+  {
+   "day": 4,
+   "icon": "🚗",
+   "tone": "funny",
+   "title": "Cierpliwość level: korek",
+   "ref": "1 Kor 13,4",
+   "verse": "Miłość cierpliwa jest, łaskawa jest, miłość nie zajrzy, złości nie wyrządza, nie nadyma się…",
+   "thought": "Miłość jest cierpliwa. Także wtedy, gdy ktoś przed Tobą płaci w sklepie monetami po jednym groszu. 😄",
+   "deed": "Przepuść dziś kogoś w kolejce albo na drodze."
+  },
+  {
+   "day": 5,
+   "icon": "🛋️",
+   "tone": "reflective",
+   "title": "Wolno się zmęczyć",
+   "ref": "Mt 11,28",
+   "verse": "Pójdźcie do mnie wszyscy, którzy pracujecie i jesteście obciążeni, a Ja was ochłodzę.",
+   "thought": "Nie musisz nieść wszystkiego sam. Odpoczynek to nie porażka, to część drogi.",
+   "deed": "Zrób dziś coś miłego dla siebie, bez wyrzutów sumienia."
+  },
+  {
+   "day": 6,
+   "icon": "🎅",
+   "tone": "motivating",
+   "title": "Mikołajki",
+   "ref": "Dz 20,35",
+   "verse": "Wszystkom wam ukazał, iż tak pracując potrzeba podejmować słabe, a pamiętać na słowo Pana Jezusowe, że on mówił: Szczęśliwsza jest dawać, niżeli brać.",
+   "thought": "Św. Mikołaj z Miry dawał po cichu i nie czekał na lajki. Dlatego pamiętamy go od 1700 lat.",
+   "deed": "Zostaw komuś anonimowy drobiazg albo miłą karteczkę."
+  },
+  {
+   "day": 7,
+   "icon": "🕊️",
+   "tone": "funny",
+   "title": "Ambasador pokoju",
+   "ref": "Mt 5,9",
+   "verse": "Błogosławieni pokój czyniący; albowiem nazwani będą synami Bożymi.",
+   "thought": "Czasem największym aktem pokoju jest niedopisanie ostatniego komentarza w internetowej dyskusji.",
+   "deed": "Napisz do osoby, z którą masz „cichy dystans”, choćby „Hej, co słychać?”"
+  },
+  {
+   "day": 8,
+   "icon": "💙",
+   "tone": "reflective",
+   "title": "Łaski pełna",
+   "ref": "Łk 1,28",
+   "verse": "I wszedłszy Aniół do niéj, rzekł: Bądź pozdrowiona łaski pełna, Pan z tobą, błogosławionaś ty między niewiastami.",
+   "thought": "Maryja usłyszała „Bądź pozdrowiona” w zwykły dzień, przy zwykłych zajęciach. Wielkie rzeczy rzadko zapowiadają się fanfarami.",
+   "deed": "Zauważ dziś w kimś coś dobrego i powiedz mu o tym."
+  },
+  {
+   "day": 9,
+   "icon": "🐺",
+   "tone": "funny",
+   "title": "Wilk i jagnię",
+   "ref": "Iz 11,6",
+   "verse": "Będzie mieszkał wilk z jagnięciem, a pard z koźlęciem legać będzie: cielę i lew i owca pospołu mieszkać będą, a dziecię małe pędzić je będzie.",
+   "thought": "Skoro wilk ma zamieszkać z jagnięciem, to Ty dasz radę z sąsiadem, który wierci w niedzielę. 😉",
+   "deed": "Uśmiechnij się do sąsiada albo zagadaj na klatce."
+  },
+  {
+   "day": 10,
+   "icon": "📅",
+   "tone": "motivating",
+   "title": "Tylko dziś",
+   "ref": "Mt 6,34",
+   "verse": "Nie troszczcież się tedy o jutrze; albowiem jutrzejszy dzień sam o się troskać się będzie. Dosyćci ma dzień na swéj nędzy.",
+   "thought": "Nie musisz dziś wygrać całego Adwentu. Wystarczy wygrać dzisiaj.",
+   "deed": "Zrób jedną rzecz, którą odkładasz od tygodnia, nawet małą."
+  },
+  {
+   "day": 11,
+   "icon": "✨",
+   "tone": "motivating",
+   "title": "Złota zasada",
+   "ref": "Łk 6,31",
+   "verse": "A jako chcecie, aby wam ludzie czynili, także im i wy czyńcie.",
+   "thought": "Najprostsza instrukcja obsługi ludzi, jaką kiedykolwiek napisano. Działa bez aktualizacji od 2000 lat.",
+   "deed": "Podziękuj komuś, komu zwykle nie dziękujesz: kurierowi, kasjerce, kierowcy."
+  },
+  {
+   "day": 12,
+   "icon": "🕯️",
+   "tone": "reflective",
+   "title": "Światło w ciemności",
+   "ref": "J 1,5",
+   "verse": "A światłość w ciemnościach świeci, a ciemności jéj nie ogarnęły.",
+   "thought": "Jedna świeczka nie rozjaśni całego pokoju, ale wystarczy, żeby nikt się nie potknął. Bądź taką świeczką.",
+   "deed": "Odwiedź albo zadzwoń do kogoś samotnego."
+  },
+  {
+   "day": 13,
+   "icon": "🌹",
+   "tone": "motivating",
+   "title": "Weselcie się!",
+   "ref": "Flp 4,4",
+   "verse": "Weselcie się zawsze w Panu; powtóre mówię: weselcie się.",
+   "thought": "Połowa drogi za Tobą! Radość to nie brak problemów, to wiedza, że nie jesteś z nimi sam.",
+   "deed": "Wypisz 3 rzeczy z tego tygodnia, za które jesteś wdzięczny."
+  },
+  {
+   "day": 14,
+   "icon": "👂",
+   "tone": "funny",
+   "title": "Dwoje uszu, jedne usta",
+   "ref": "Jk 1,19",
+   "verse": "Wiecie, bracia moi najmilsi! niech wszelki człowiek będzie prędki ku słuchaniu, a leniwy ku mówieniu, i leniwy ku gniewowi.",
+   "thought": "Proporcja nie jest przypadkowa. 😄 Słuchaj dwa razy więcej, niż mówisz.",
+   "deed": "W dzisiejszej rozmowie zadaj pytanie i nie przerywaj odpowiedzi."
+  },
+  {
+   "day": 15,
+   "icon": "💡",
+   "tone": "motivating",
+   "title": "Wy jesteście światłem",
+   "ref": "Mt 5,14",
+   "verse": "Wy jesteście światłość świata. Nie może się miasto zakryć na górze osadzone…",
+   "thought": "Nie chodzi o to, żeby świecić najjaśniej, tylko żeby nie gasnąć. Dwa tygodnie wytrwania to już jest światło.",
+   "deed": "Podziel się z kimś czymś, co Cię ostatnio ucieszyło."
+  },
+  {
+   "day": 16,
+   "icon": "🤍",
+   "tone": "reflective",
+   "title": "Przebaczam (spróbuję)",
+   "ref": "Kol 3,13",
+   "verse": "Jedni drugich znosząc i odpuszczając sobie, jeźli kto ma skargę przeciw komu: jako i Pan odpuścił wam, tak i wy.",
+   "thought": "Przebaczenie to nie udawanie, że nic się nie stało. To decyzja, że to, co się stało, nie będzie Tobą rządzić.",
+   "deed": "Pomódl się za kogoś, kto Cię zranił, albo po prostu życz mu dobrze."
+  },
+  {
+   "day": 17,
+   "icon": "🍪",
+   "tone": "funny",
+   "title": "Nic niemożliwego",
+   "ref": "Łk 1,37",
+   "verse": "Bo u Boga nie będzie żadne słowo niepodobne.",
+   "thought": "Jeśli Bóg potrafi sprawić cuda, to Twoje „bez słodyczy” też ma szansę. Nawet przy firmowej wigilii. 🍪",
+   "deed": "Zrób coś, czego „na pewno nie dasz rady”, choćby w małej skali."
+  },
+  {
+   "day": 18,
+   "icon": "🔨",
+   "tone": "reflective",
+   "title": "Józefie, nie bój się",
+   "ref": "Mt 1,20",
+   "verse": "A gdy to on myślił, oto Aniół Pański ukazał mu się we śnie, mówiąc: Józephie, synu Dawidów! nie bój się przyjąć Maryi, małżonki twéj; albowiem co się w niéj urodziło, jest z Ducha Świętego.",
+   "thought": "Józef nie mówi w Ewangelii ani słowa, a robi wszystko, co trzeba. Czyny mówią głośniej.",
+   "deed": "Pomóż komuś w domu bez proszenia i bez ogłaszania tego."
+  },
+  {
+   "day": 19,
+   "icon": "🧩",
+   "tone": "funny",
+   "title": "Instrukcja szczęścia",
+   "ref": "1 Tes 5,16-18",
+   "verse": "Zawsze się weselcie. Bez przestanku się módlcie. We wszystkiem dziękujcie; albowiem ta jest wola Boża w Chrystusie Jezusie ku wam wszystkim.",
+   "thought": "Trzy proste kroki: weselcie się, módlcie się, dziękujcie. Prościej niż złożenie szafki z IKEA. 😄",
+   "deed": "Przed snem podziękuj za trzy rzeczy z dzisiejszego dnia."
+  },
+  {
+   "day": 20,
+   "icon": "🙏",
+   "tone": "reflective",
+   "title": "Oto ja",
+   "ref": "Łk 1,38",
+   "verse": "I rzekła Marya: Oto służebnica Pańska, niechaj mi się stanie według słowa twego. I odszedł od niéj Aniół.",
+   "thought": "„Niech mi się stanie” to najodważniejsze słowa Adwentu. Zgoda na to, czego nie da się zaplanować.",
+   "deed": "Odpuść dziś jedną rzecz, której nie kontrolujesz."
+  },
+  {
+   "day": 21,
+   "icon": "🌌",
+   "tone": "motivating",
+   "title": "Najdłuższa noc",
+   "ref": "Łk 1,46-47",
+   "verse": "I rzekła Marya: Wielbij, duszo moja, Pana, i rozradował się duch mój w Bogu, Zbawicielu moim.",
+   "thought": "Dziś (mniej więcej) najkrótszy dzień w roku. Od jutra światła będzie już tylko przybywać. Dosłownie i w przenośni.",
+   "deed": "Zaśpiewaj albo zanuć dziś kolędę, nawet jeśli fałszujesz."
+  },
+  {
+   "day": 22,
+   "icon": "🚪",
+   "tone": "funny",
+   "title": "Kołaczcie",
+   "ref": "Mt 7,7",
+   "verse": "Proście, a będzie wam dano; szukajcie, a najdziecie; kołaczcie, a będzie wam otworzono.",
+   "thought": "Nie wszystkie drzwi otwierają się od razu. Ale te w tym kalendarzu jakoś się otwierają, prawda? 😉",
+   "deed": "Poproś kogoś o pomoc, nawet w drobnej sprawie. To też jest odwaga."
+  },
+  {
+   "day": 23,
+   "icon": "❤️",
+   "tone": "reflective",
+   "title": "Tak bardzo",
+   "ref": "J 3,16",
+   "verse": "Albowiem tak Bóg umiłował świat, że Syna swego jednorodzonego dał, aby wszelki, kto wierzy weń, nie zginął, ale miał żywot wieczny.",
+   "thought": "Cała Ewangelia w jednym zdaniu. Jutro przypomnimy sobie, że Bóg nie przyszedł do idealnych ludzi, tylko do prawdziwych.",
+   "deed": "Przygotuj puste nakrycie albo pomyśl, kogo możesz zaprosić."
+  },
+  {
+   "day": 24,
+   "icon": "⭐",
+   "tone": "motivating",
+   "title": "Wigilia",
+   "ref": "Łk 2,10-11",
+   "verse": "I rzekł im Aniół: Nie bójcie się; bo oto opowiadam wam wesele wielkie, które będzie wszystkiemu ludowi, iż się wam dziś narodził Zbawiciel, który jest Chrystus Pan, w mieście Dawidowem.",
+   "thought": "Udało się! Niezależnie od liczby odhaczonych kropek, jesteś tutaj. Znajdź kartkę z dnia 1. Pamiętasz, po co to wszystko?",
+   "deed": "Przełam się opłatkiem z kimś, z kim to dla Ciebie najtrudniejsze."
+  }
+ ]
+}

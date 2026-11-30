@@ -1,0 +1,200 @@
+{
+ "meta": {
+  "mode": "christmas",
+  "lang": "en"
+ },
+ "days": [
+  {
+   "day": 1,
+   "icon": "📆",
+   "tone": "motivating",
+   "title": "Let’s begin!",
+   "text": "The first printed Advent calendars appeared in Germany in the early 20th century. This one is digital, but its surprises are just as good. 😉",
+   "challenge": "Set your phone wallpaper to something festive."
+  },
+  {
+   "day": 2,
+   "icon": "☃️",
+   "tone": "motivating",
+   "title": "Small change, big effect",
+   "text": "Habits grow like a snowman: you start with a tiny snowball, and then it rolls on its own. The first days are the hardest. You’re getting through them right now.",
+   "challenge": "Drink a glass of water right after you wake up."
+  },
+  {
+   "day": 3,
+   "icon": "🚀",
+   "tone": "funny",
+   "title": "Jingle bells in space",
+   "text": "In 1965, the Gemini 6 astronauts played “Jingle Bells” in space on a harmonica and little bells. It was the first song ever performed in space.",
+   "challenge": "Make a Christmas playlist today, or add 3 songs to yours."
+  },
+  {
+   "day": 4,
+   "icon": "🎄",
+   "tone": "reflective",
+   "title": "You don’t have to be perfect",
+   "text": "Christmas trees aren’t symmetrical either, and everyone loves them anyway. A bad day doesn’t make a bad December.",
+   "challenge": "Forgive yourself for one slip-up this week."
+  },
+  {
+   "day": 5,
+   "icon": "✉️",
+   "tone": "funny",
+   "title": "Santa before cola",
+   "text": "Santa’s red suit was showing up in illustrations as early as the 19th century, long before the famous cola ads of the 1930s.",
+   "challenge": "Write a letter to Santa. Seriously, it lifts your mood."
+  },
+  {
+   "day": 6,
+   "icon": "🎅",
+   "tone": "motivating",
+   "title": "St. Nicholas Day",
+   "text": "The real St. Nicholas was a 4th-century bishop of Myra who reportedly slipped money to people in need in secret. The first influencer who didn’t want the reach.",
+   "challenge": "Give someone a small surprise."
+  },
+  {
+   "day": 7,
+   "icon": "🦌",
+   "tone": "funny",
+   "title": "Reindeer have a secret",
+   "text": "Male reindeer shed their antlers in autumn, while females keep theirs through winter. So Santa’s team is most likely… all girls. 💪",
+   "challenge": "Do 20 squats today. Reindeer train too."
+  },
+  {
+   "day": 8,
+   "icon": "❄️",
+   "tone": "reflective",
+   "title": "Six arms",
+   "text": "Every snowflake has six-fold symmetry, yet two identical ones practically never happen. Your path doesn’t have to look like anyone else’s either.",
+   "challenge": "Go for a 15-minute walk without headphones."
+  },
+  {
+   "day": 9,
+   "icon": "🍪",
+   "tone": "motivating",
+   "title": "A Toruń tradition",
+   "text": "Gingerbread has been baked in Toruń, Poland, since the Middle Ages. It’s one of the most famous Polish flavours in the world.",
+   "challenge": "Bake something, or buy some gingerbread and share it."
+  },
+  {
+   "day": 10,
+   "icon": "⏸️",
+   "tone": "reflective",
+   "title": "Pause",
+   "text": "December is a race: gifts, Christmas parties, deadlines. What if today you didn’t speed anything up?",
+   "challenge": "5 minutes of silence: no screen, no music."
+  },
+  {
+   "day": 11,
+   "icon": "🍗",
+   "tone": "funny",
+   "title": "A bucket instead of carp",
+   "text": "In Japan, a popular Christmas tradition is… a bucket of KFC. People order it in advance! Every tradition was new once.",
+   "challenge": "Invent your own small Christmas tradition."
+  },
+  {
+   "day": 12,
+   "icon": "🇳🇴",
+   "tone": "reflective",
+   "title": "A tree from Norway",
+   "text": "Since 1947, Norway has sent London a Christmas tree for Trafalgar Square every year, as thanks for help during the war. Gratitude can last for decades.",
+   "challenge": "Send someone a thank-you message for something from years ago."
+  },
+  {
+   "day": 13,
+   "icon": "🎉",
+   "tone": "motivating",
+   "title": "St. Lucy brings the light",
+   "text": "A Polish proverb says the days start getting longer from St. Lucy’s Day (December 13). Astronomically it’s a bit early, but the mood is right. You’re halfway there!",
+   "challenge": "Reward yourself for making it halfway with something small."
+  },
+  {
+   "day": 14,
+   "icon": "🏠",
+   "tone": "funny",
+   "title": "Home Alone",
+   "text": "In Poland, “Home Alone” (known simply as “Kevin”) airs on TV every Christmas — few films are so tied to the holidays there. Would Kevin keep better resolutions than you? 😄",
+   "challenge": "Watch something festive today without scrolling on your phone."
+  },
+  {
+   "day": 15,
+   "icon": "💃",
+   "tone": "motivating",
+   "title": "Movement is a gift",
+   "text": "Every walk is a gift you give your future self. Future You is already saying “thanks”.",
+   "challenge": "10 minutes of movement: dancing in the kitchen counts."
+  },
+  {
+   "day": 16,
+   "icon": "🌲",
+   "tone": "funny",
+   "title": "Christmas trees in Poland",
+   "text": "The custom of decorating a Christmas tree only came to Poland from Germany in the 19th century. Before that, people hung a “podłaźniczka” — the top of a fir or spruce — from the ceiling.",
+   "challenge": "Hang up something festive, even just one bauble."
+  },
+  {
+   "day": 17,
+   "icon": "💭",
+   "tone": "reflective",
+   "title": "What do I really want?",
+   "text": "Christmas Eve is a week away. If instead of a gift you could get one non-material thing, what would it be?",
+   "challenge": "Write down your answer and tell it to someone close to you."
+  },
+  {
+   "day": 18,
+   "icon": "🔴",
+   "tone": "motivating",
+   "title": "Rudolph’s debut",
+   "text": "Rudolph the Red-Nosed Reindeer was created in 1939 for a promotional booklet by an American department store. The misfit who ends up leading the team.",
+   "challenge": "Praise someone for what makes them stand out."
+  },
+  {
+   "day": 19,
+   "icon": "🎸",
+   "tone": "reflective",
+   "title": "Silent Night",
+   "text": "“Silent Night” was first performed in 1818 in Oberndorf, Austria, accompanied by a guitar. Supposedly the organ was broken. Good things are born from breakdowns.",
+   "challenge": "Do something “quick and dirty” instead of perfectly — just get it done."
+  },
+  {
+   "day": 20,
+   "icon": "⚽",
+   "tone": "reflective",
+   "title": "The 1914 truce",
+   "text": "On Christmas 1914, soldiers on the Western Front spontaneously stopped fighting, sang carols and exchanged small gifts. Peace starts with one person.",
+   "challenge": "End one small conflict, even if it’s over the TV remote."
+  },
+  {
+   "day": 21,
+   "icon": "☀️",
+   "tone": "motivating",
+   "title": "Solstice",
+   "text": "Around December 21 comes the shortest day of the year. From now on, it only gets brighter. Literally!",
+   "challenge": "Catch some daylight today, even just 10 minutes."
+  },
+  {
+   "day": 22,
+   "icon": "🥟",
+   "tone": "funny",
+   "title": "Twelve dishes",
+   "text": "Traditionally, a Polish Christmas Eve table should hold 12 dishes, with a little hay under the tablecloth. Nobody says you have to try them all… but you should. 😄",
+   "challenge": "Help someone with their Christmas preparations."
+  },
+  {
+   "day": 23,
+   "icon": "🍽️",
+   "tone": "reflective",
+   "title": "The empty place setting",
+   "text": "The Polish tradition of leaving an extra place at the Christmas Eve table for an unexpected guest is a beautiful thought: there’s still room in my home.",
+   "challenge": "Think of someone you could send holiday wishes to tomorrow, even if you usually don’t."
+  },
+  {
+   "day": 24,
+   "icon": "⭐",
+   "tone": "motivating",
+   "title": "Christmas Eve",
+   "text": "You made it to the end! The Christmas wafer (opłatek) is a Polish tradition you’ll hardly find anywhere else. Breaking it together says: “I wish you well.” Merry Christmas!",
+   "challenge": "Show off your result: download your summary card."
+  }
+ ]
+}

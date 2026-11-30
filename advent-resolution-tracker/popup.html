@@ -13,7 +13,8 @@
 
 <body>
     <div class="container">
-        <header>
+        <header style="position: relative;">
+
             <h1>Advent Resolutions</h1>
             <div class="add-resolution-container">
                 <button id="open-add-modal-btn" class="main-action-btn">Add Resolution</button>
@@ -55,15 +56,12 @@
     <!-- Modal for Day Details -->
     <div id="day-modal" class="modal hidden">
         <div class="modal-content">
-            <span class="close-modal" id="close-day-modal"
-                onclick="document.getElementById('day-modal').classList.add('hidden')">&times;</span>
             <h2 id="modal-day-title">Day 1</h2>
             <div id="modal-resolutions-list">
                 <!-- Checkboxes for resolutions -->
             </div>
             <div class="modal-footer">
-                <button id="close-day-modal-btn" class="modal-done-btn"
-                    onclick="document.getElementById('day-modal').classList.add('hidden')">Done</button>
+                <button id="close-day-modal-btn" class="modal-done-btn">Done</button>
             </div>
         </div>
     </div>
@@ -71,8 +69,7 @@
     <!-- Modal for Adding Resolution -->
     <div id="add-resolution-modal" class="modal hidden">
         <div class="modal-content add-modal-content">
-            <span class="close-modal" id="close-add-modal"
-                onclick="document.getElementById('add-resolution-modal').classList.add('hidden')">&times;</span>
+            <span class="close-modal" id="close-add-modal">&times;</span>
             <h2>New Resolution</h2>
             <div class="add-form-wrapper">
                 <div class="color-picker-wrapper">

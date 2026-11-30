@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pl" data-theme="cream" data-mode="advent">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Advent</title>
+  <link rel="icon" href="icons/icon32.png">
+  <link rel="stylesheet" href="styles/base.css">
+  <link rel="stylesheet" href="styles/app.css">
+</head>
+<body>
+  <a class="skip-link" href="#today" data-i18n="skipToContent"></a>
+  <div class="app">
+    <header class="topbar">
+      <div class="brand">
+        <img src="icons/icon48.png" alt="" width="36" height="36">
+        <span class="brand-name" data-i18n="appTitle"></span>
+      </div>
+      <div class="topbar-actions">
+        <button id="mode-chip" class="chip-btn" type="button"></button>
+        <button id="btn-settings" class="icon-btn" type="button" data-i18n-aria="settings" data-i18n-title="settings">⚙️</button>
+      </div>
+    </header>
+
+    <main>
+      <div class="hero-grid">
+        <section id="today" class="card today-card" tabindex="-1" aria-live="polite"></section>
+        <section id="progress" class="card progress-card"></section>
+      </div>
+      <div id="prompts"></div>
+      <section class="card calendar-card" aria-labelledby="cal-title">
+        <div class="card-head">
+          <h2 id="cal-title" class="card-title" data-i18n="yourCalendar"></h2>
+          <p class="muted small" data-i18n="calendarHint"></p>
+        </div>
+        <div id="doors" class="doors"></div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <button id="btn-support" class="link-btn" type="button">☕ <span data-i18n="supportAuthor"></span></button>
+      <span class="dot-sep" aria-hidden="true">·</span>
+      <a id="link-privacy" class="link-btn" href="#" target="_blank" rel="noopener" data-i18n="privacy"></a>
+      <span class="dot-sep" aria-hidden="true">·</span>
+      <span id="version" class="muted small"></span>
+    </footer>
+  </div>
+  <script type="module" src="app.js"></script>
+</body>
+</html>
