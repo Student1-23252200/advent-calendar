@@ -3,9 +3,8 @@
 Paczka: `dist/advent-calendar-2.0.0.zip` · Grafiki: `tools/store/` · Polityka prywatności: `docs/privacy.html`
 
 ## 0. Przed wysłaniem
-1. W `docs/privacy.html` zamień `TWÓJ-EMAIL@example.com` / `YOUR-EMAIL@example.com` na swój adres.
-2. Wystaw politykę prywatności publicznie (najprościej GitHub Pages: repo → Settings → Pages → branch `main`, folder `/docs`; adres będzie `https://<login>.github.io/<repo>/privacy.html`).
-3. Wpisz ten adres w `extension/src/config.js` → `PRIVACY_URL`, potem `zsh tools/package.sh`.
+1. Repo na GitHubie: Settings → Pages → Branch `main`, folder `/docs` → Save (repo musi być publiczne).
+2. Link do polityki prywatności (do wklejenia w formularzu sklepu): **https://student1-23252200.github.io/advent-calendar/privacy.html** (jest już wpisany w `PRIVACY_URL`).
 
 ## 1. Konto deweloperskie
 https://chrome.google.com/webstore/devconsole: zaloguj się kontem Google. Jednorazowa opłata rejestracyjna to 5 USD (jeśli konto już masz, pomiń).

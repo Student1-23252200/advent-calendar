@@ -18,7 +18,7 @@ export const SUPPORT_LINKS = Object.freeze({
   en: BMC_URL,
 });
 
-export const PRIVACY_URL = ''; // TODO(author): link to the privacy policy page (e.g. GitHub Pages)
+export const PRIVACY_URL = 'https://student1-23252200.github.io/advent-calendar/privacy.html';
 
 /** Chrome Web Store listing — runtime id equals the store id once published. */
 export function storeUrl() {

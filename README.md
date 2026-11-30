@@ -46,9 +46,9 @@ node tools/qa.mjs tools/scenarios/store.mjs tools/store     # grafiki do Chrome 
 zsh tools/package.sh   # → dist/advent-calendar-<wersja>.zip (sprawdza testy i limit 1 MB)
 ```
 
-Przed publikacją uzupełnij w `extension/src/config.js`:
-- `SUPPORT_LINKS.en` – link Buy Me a Coffee / Ko-fi (dla EN; pusty = Suppi),
-- `PRIVACY_URL` – strona z polityką prywatności (wymagana w formularzu CWS).
+Konfiguracja w `extension/src/config.js`:
+- `BMC_URL` – link Buy Me a Coffee,
+- `PRIVACY_URL` – ustawiony na stronę z `docs/privacy.html` (GitHub Pages).
 
 ## Uprawnienia (uzasadnienie do CWS)
 
