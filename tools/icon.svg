@@ -1,5 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 128 128">
   <defs>
+    <style>@font-face{font-family:"Berkshire Swash";src:url("/assets/fonts/berkshire-swash-latin-400-normal.woff2") format("woff2");}</style>
     <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
       <stop offset="0" stop-color="#2B4A8C"/>
       <stop offset="1" stop-color="#0F1D45"/>
@@ -42,12 +43,11 @@
   <path d="M34 86 Q64 99 94 85" stroke="#F4D06F" stroke-width="2.2" fill="none" stroke-linecap="round"/>
   <!-- ornaments -->
   <circle cx="56" cy="50" r="3.4" fill="#E94B4B" stroke="#8E1F1F" stroke-width=".8"/>
-  <circle cx="72" cy="66" r="3.6" fill="#4FA3F5" stroke="#1D5C99" stroke-width=".8"/>
-  <circle cx="52" cy="72" r="3.4" fill="#FFD54A" stroke="#B88710" stroke-width=".8"/>
-  <circle cx="44" cy="92" r="3.8" fill="#E94B4B" stroke="#8E1F1F" stroke-width=".8"/>
-  <circle cx="68" cy="90" r="3.8" fill="#FFD54A" stroke="#B88710" stroke-width=".8"/>
-  <circle cx="86" cy="93" r="3.6" fill="#4FA3F5" stroke="#1D5C99" stroke-width=".8"/>
-  <circle cx="74" cy="46" r="0" fill="none"/>
+  <circle cx="40" cy="98" r="3.4" fill="#FFD54A" stroke="#B88710" stroke-width=".8"/>
+  <circle cx="88" cy="98" r="3.4" fill="#4FA3F5" stroke="#1D5C99" stroke-width=".8"/>
+  <circle cx="64" cy="64" r="0" fill="none"/>
+  <!-- AC monogram -->
+  <text x="64" y="88" text-anchor="middle" font-family="'Berkshire Swash', Georgia, serif" font-size="33" fill="#D62828" stroke="#FFF6DC" stroke-width="3.6" stroke-linejoin="round" paint-order="stroke fill">AC</text>
   <!-- star -->
   <path d="M64 7 L68.4 18.4 L80.6 19 L71.1 26.6 L74.3 38.4 L64 31.6 L53.7 38.4 L56.9 26.6 L47.4 19 L59.6 18.4 Z" fill="url(#star)" stroke="#C48A12" stroke-width="1.6" stroke-linejoin="round"/>
 </svg>
